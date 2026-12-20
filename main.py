@@ -350,7 +350,6 @@ exit_button.pack(pady=5)
 
 def start_interface():
     create_snow()
-    canvas.lower()
     animate_snow()
 
 root.after(200, start_interface)
